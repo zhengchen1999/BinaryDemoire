@@ -3,13 +3,15 @@
 [Zheng Chen](https://zhengchen1999.github.io/), [Zhi Yang](https://github.com/yandzhi), [Xiaoyang Liu](https://xyliu339.github.io/), [Weihang Zhang](), [Mengfan Wang](), [Yifan Fu](), [Linghe Kong](), [Yulun Zhang](http://yulunzhang.com/),"BinaryDemoire: Moiré-Aware Binarization for Image Demoiréing", arXiv, 2026
 
 <div>
-<a href="https://github.com/zhengchen1999/BinaryDemoire/releases" target='_blank' style="text-decoration: none;"><img src="https://img.shields.io/github/downloads/zhengchen1999/BinaryDemoire/total?color=green&style=flat"></a>
-<a href="https://github.com/zhengchen1999/BinaryDemoire" target='_blank' style="text-decoration: none;"><img src="https://visitor-badge.laobi.icu/badge?page_id=zhengchen1999/BinaryDemoire"></a>
+<a href="https://github.com/zhengchen1999/BinaryDemoire" target='_blank' style="text-decoration: none;"><img src="https://visitor-badge.laobi.icu/badge?page_id=zhengchen1999/BinaryDemoire"></a><br>
 <a href="https://github.com/zhengchen1999/BinaryDemoire/stargazers" target='_blank' style="text-decoration: none;"><img src="https://img.shields.io/github/stars/zhengchen1999/BinaryDemoire?style=social"></a>
 </div>
 
 
 [[project](https://zheng-chen.cn/BinaryDemoire/)] [[arXiv](http://arxiv.org/abs/2602.03176)] [[supplementary material](https://github.com/zhengchen1999/BinaryDemoire/releases/download/v1/Supplementary_Material.pdf)]
+
+
+[![Supplement downloads](https://img.shields.io/github/downloads/zhengchen1999/BinaryDemoire/v1/Supplementary_Material.pdf?displayAssetName=false&label=Supplement%20downloads&color=3674A7)](https://github.com/zhengchen1999/BinaryDemoire/releases/tag/v1)
 
 
 
